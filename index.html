@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Postcards From Sanjay — Stories from the Road</title>
+  <meta name="description" content="Postcards From Sanjay — a travel blog by Sanjay, a 33-year-old explorer based in Oslo, Norway. Discover travel stories, cinematic videos, photography, and honest tips from the road." />
+  <meta name="keywords" content="travel blog, Norway, Oslo, travel tips, travel photography, adventure, wanderlust, Sanjay" />
+  <meta name="author" content="Sanjay" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Postcards From Sanjay — Stories from the Road" />
+  <meta property="og:description" content="A travel blog by Sanjay, based in Oslo, Norway. Real stories, honest tips, and cinematic travel content." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/og-cover.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Postcards From Sanjay" />
+  <meta name="twitter:description" content="Travel blog by Sanjay — Oslo-based explorer sharing stories from the road." />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://yourusername.github.io/postcards-from-sanjay/" />
+
+  <!-- Favicon (replace with your own) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Animated Particle Background -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- ════════════════════════════════════════════
+       NAVIGATION
+       ════════════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo" aria-label="Postcards From Sanjay — Home">
+      Postcards <span>From Sanjay</span>
+    </a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#videos">Videos</a></li>
+      <li><a href="#tips">Travel Tips</a></li>
+      <li><a href="#contact" class="nav-cta">Say Hello</a></li>
+    </ul>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ════════════════════════════════════════════
+       HERO SECTION
+       ════════════════════════════════════════════ -->
+  <section id="hero" aria-label="Hero">
+
+    <!-- Hero video background — replace src with your own MP4 -->
+    <div class="hero-video-bg">
+      <div class="hero-video-fallback"></div>
+      <!--
+        To use your own hero video, uncomment and set the src:
+        <video id="hero-video" autoplay muted loop playsinline preload="none" poster="images/hero-poster.jpg">
+          <source src="videos/hero.mp4" type="video/mp4" />
+        </video>
+      -->
+    </div>
+
+    <!-- Gradient overlay -->
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <!-- Hero content -->
+    <div class="hero-content">
+      <div class="hero-eyebrow" aria-label="Travel blog by Sanjay from Oslo">
+        Travel · Stories · Adventure
+      </div>
+
+      <h1 class="hero-title">
+        Postcards<br />
+        <span class="accent">From Sanjay</span>
+      </h1>
+
+      <p class="hero-tagline">
+        Every journey leaves a mark — here are mine, written in light, shadow, and honest words.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#gallery" class="btn-primary" id="hero-explore-btn">
+          ✦ &nbsp;Explore the Journey
+        </a>
+        <a href="#about" class="btn-outline" id="hero-about-btn">
+          About Sanjay
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="hero-scroll-hint" aria-hidden="true">
+      Scroll
+      <span class="scroll-arrow"></span>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════
+       STATS STRIP
+       ════════════════════════════════════════════ -->
+  <section id="stats" aria-label="Travel statistics">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <div class="stat-number" data-count="42" data-suffix="+" id="stat-countries">0+</div>
+          <div class="stat-label">Countries Visited</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-count="6" data-suffix="" id="stat-continents">0</div>
+          <div class="stat-label">Continents Explored</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-count="120" data-suffix="+" id="stat-stories">0+</div>
+          <div class="stat-label">Stories Written</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-number" data-count="5" data-suffix=" yrs" id="stat-years">0 yrs</div>
+          <div class="stat-label">Years on the Road</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════
+       ABOUT SECTION
+       ════════════════════════════════════════════ -->
+  <section id="about" aria-label="About Sanjay">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Photo -->
+        <div class="about-image-wrap reveal">
+          <div class="about-decor" aria-hidden="true"></div>
+          <div class="about-photo-frame">
+            <!--
+              Replace with your actual photo:
+              <img src="images/sanjay-profile.jpg" alt="Sanjay — travel blogger based in Oslo, Norway" />
+            -->
+            <div class="about-photo-placeholder" aria-label="Profile photo placeholder">
+              <span class="placeholder-icon">🌍</span>
+              <span>Add your photo here</span>
+              <small style="font-size:0.75rem;opacity:0.6;">images/sanjay-profile.jpg</small>
+            </div>
+          </div>
+          <div class="about-badge" aria-label="33 years old">
+            <span class="badge-num">33</span>
+            <span class="badge-text">Years<br/>Young</span>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="about-content reveal">
+          <p class="section-label">The Storyteller</p>
+          <h2 class="section-title">Hi, I'm Sanjay.</h2>
+          <div class="divider" aria-hidden="true"></div>
+
+          <p class="about-bio">
+            Born with <strong>wanderlust in my veins</strong>, I trade Oslo's fjords for the world's most extraordinary places — one postcard at a time. I capture the soul of every destination through photography, video, and honest storytelling that goes beyond the tourist trail.
+          </p>
+          <p class="about-bio" style="margin-top: 16px;">
+            Based in <strong>Oslo, Norway</strong>, I chase first light on distant mountains, get lost in ancient medinas, and find connection in the most unexpected corners of our planet. This is where I share it all.
+          </p>
+
+          <!-- Meta info -->
+          <div class="about-meta" role="list" aria-label="About details">
+            <div class="about-meta-item" role="listitem">
+              <span class="meta-icon" aria-hidden="true">📍</span>
+              <span>Based in Oslo, Norway</span>
+            </div>
+            <div class="about-meta-item" role="listitem">
+              <span class="meta-icon" aria-hidden="true">✈️</span>
+              <span>Explorer of 42+ countries across 6 continents</span>
+            </div>
+            <div class="about-meta-item" role="listitem">
+              <span class="meta-icon" aria-hidden="true">🎬</span>
+              <span>Photographer · Filmmaker · Travel Writer</span>
+            </div>
+            <div class="about-meta-item" role="listitem">
+              <span class="meta-icon" aria-hidden="true">🌙</span>
+              <span>Favourite trip: Midnight sun in Svalbard</span>
+            </div>
+          </div>
+
+          <!-- Social icons -->
+          <div class="about-social" role="list" aria-label="Social media links">
+            <a href="#" class="social-btn" role="listitem" aria-label="Instagram" title="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-btn" role="listitem" aria-label="YouTube" title="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.41 19.1C5.12 19.56 12 19.56 12 19.56s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95 29 29 0 0 0 .46-5.32 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </a>
+            <a href="#" class="social-btn" role="listitem" aria-label="Twitter / X" title="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+            <a href="#" class="social-btn" role="listitem" aria-label="Pinterest" title="Pinterest">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.03-2.83.19-.77 1.27-5.39 1.27-5.39s-.32-.65-.32-1.61c0-1.51.88-2.64 1.97-2.64.93 0 1.38.7 1.38 1.54 0 .94-.6 2.34-.91 3.64-.26 1.09.54 1.97 1.6 1.97 1.92 0 3.4-2.02 3.4-4.95 0-2.59-1.86-4.4-4.52-4.4-3.08 0-4.89 2.31-4.89 4.7 0 .93.36 1.93.8 2.47.09.1.1.2.07.31-.08.34-.27 1.09-.31 1.24-.05.2-.17.24-.38.15-1.44-.67-2.34-2.78-2.34-4.48 0-3.64 2.64-6.98 7.62-6.98 4 0 7.1 2.85 7.1 6.66 0 3.97-2.5 7.17-5.97 7.17-1.17 0-2.27-.61-2.64-1.32l-.72 2.68c-.26.99-.96 2.24-1.43 2.99.32.1.65.15 1 .15 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════
+       GALLERY SECTION
+       ════════════════════════════════════════════ -->
+  <section id="gallery" aria-label="Photo gallery">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-header-left">
+          <p class="section-label">Through the Lens</p>
+          <h2 class="section-title">Moments Collected</h2>
+        </div>
+        <div class="filter-tabs" role="tablist" aria-label="Gallery filter">
+          <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true" id="filter-all">All</button>
+          <button class="filter-tab" data-filter="asia" role="tab" aria-selected="false" id="filter-asia">Asia</button>
+          <button class="filter-tab" data-filter="europe" role="tab" aria-selected="false" id="filter-europe">Europe</button>
+          <button class="filter-tab" data-filter="africa" role="tab" aria-selected="false" id="filter-africa">Africa</button>
+          <button class="filter-tab" data-filter="americas" role="tab" aria-selected="false" id="filter-americas">Americas</button>
+        </div>
+      </div>
+
+      <div class="gallery-grid" role="list" aria-label="Travel photos">
+        <!--
+          To add your photos:
+          1. Place .jpg/.webp files in the /images/ folder
+          2. Set data-src="images/your-photo.jpg" on each .gallery-item
+          3. Add an <img> inside .gallery-img-wrap with src and alt attributes
+          4. Set data-category to "asia", "europe", "africa", or "americas"
+        -->
+
+        <div class="gallery-item reveal" data-category="asia" role="listitem" tabindex="0"
+             aria-label="Bali, Indonesia — photo placeholder">
+          <div class="gallery-img-wrap">
+            <div class="gallery-placeholder" style="background:linear-gradient(135deg,#1a2a1a,#0d1a0d);">
+              <span style="font-size:2.5rem;">🌿</span>
+              <span>Bali, Indonesia</span>
+              <small style="opacity:0.5;">images/bali.jpg</small>
+            </div>
+          </div>
+          <div class="gallery-overlay" aria-hidden="true">
+            <div class="gallery-info">
+              <span class="gallery-location">Bali, Indonesia</span>
+              <span class="gallery-date">March 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="europe" role="listitem" tabindex="0"
+             aria-label="Santorini, Greece — photo placeholder">
+          <div class="gallery-img-wrap">
+            <div class="gallery-placeholder" style="background:linear-gradient(135deg,#1a1a2e,#16213e);">
+              <span style="font-size:2.5rem;">🏛️</span>
+              <span>Santorini, Greece</span>
+              <small style="opacity:0.5;">images/santorini.jpg</small>
+            </div>
+          </div>
+          <div class="gallery-overlay" aria-hidden="true">
+            <div class="gallery-info">
+              <span class="gallery-location">Santorini, Greece</span>
+              <span class="gallery-date">June 2023</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="africa" role="listitem" tabindex="0"
+             aria-label="Sahara Desert, Morocco — photo placeholder">
+          <div class="gallery-img-wrap">
+            <div class="gallery-placeholder" style="background:linear-gradient(135deg,#2a1a0a,#1a0f05);">
+              <span style="font-size:2.5rem;">🐪</span>
+              <span>Sahara, Morocco</span>
+              <small style="opacity:0.5;">images/sahara.jpg</small>
+            </div>
+          </div>
+          <div class="gallery-overlay" aria-hidden="true">
+            <div class="gallery-info">
+              <span class="gallery-location">Sahara, Morocco</span>
+              <span class="gallery-date">October 2023</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="americas" role="listitem" tabindex="0"
+             aria-label="Patagonia, Chile — photo placeholder">
+          <div class="gallery-img-wrap">
+            <div class="gallery-placeholder" style="background:linear-gradient(135deg,#0a1a2a,#051015);">
+              <span style="font-size:2.5rem;">⛰️</span>
+              <span>Patagonia, Chile</span>
+              <small style="opacity:0.5;">images/patagonia.jpg</small>
+            </div>
+          </div>
+          <div class="gallery-overlay" aria-hidden="true">
+            <div class="gallery-info">
+              <span class="gallery-location">Patagonia, Chile</span>
+              <span class="gallery-date">January 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="asia" role="listitem" tabindex="0"
+             aria-label="Kyoto, Japan — photo placeholder">
+          <div class="gallery-img-wrap">
+            <div class="gallery-placeholder" style="background:linear-gradient(135deg,#2a0a1a,#1a0512);">
+              <span style="font-size:2.5rem;">⛩️</span>
+              <span>Kyoto, Japan</span>
+              <small style="opacity:0.5;">images/kyoto.jpg</small>
+            </div>
+          </div>
+          <div class="gallery-overlay" aria-hidden="true">
+            <div class="gallery-info">
+              <span class="gallery-location">Kyoto, Japan</span>
+              <span class="gallery-date">April 2023</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal" data-category="europe" role="listitem" tabindex="0"
+             aria-label="Svalbard, Norway — photo placeholder">
+          <div class="gallery-img-wrap">
+            <div class="gallery-placeholder" style="background:linear-gradient(135deg,#0a1a2a,#060d15);">
+              <span style="font-size:2.5rem;">🌌</span>
+              <span>Svalbard, Norway</span>
+              <small style="opacity:0.5;">images/svalbard.jpg</small>
+            </div>
+          </div>
+          <div class="gallery-overlay" aria-hidden="true">
+            <div class="gallery-info">
+              <span class="gallery-location">Svalbard, Norway</span>
+              <span class="gallery-date">July 2022</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox overlay -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Photo lightbox">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">✕</button>
+      <img id="lightbox-img" src="" alt="Enlarged travel photo" />
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════
+       DESTINATION MARQUEE
+       ════════════════════════════════════════════ -->
+  <div id="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <!-- Duplicated for seamless loop -->
+      <span class="marquee-item"><span class="marquee-dot"></span>Bali</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Kyoto</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Oslo</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Marrakech</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Patagonia</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Santorini</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Svalbard</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Rajasthan</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Faroe Islands</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Maldives</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Cappadocia</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Bali</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Kyoto</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Oslo</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Marrakech</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Patagonia</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Santorini</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Svalbard</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Rajasthan</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Faroe Islands</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Maldives</span>
+      <span class="marquee-item"><span class="marquee-dot"></span>Cappadocia</span>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════
+       VIDEOS SECTION
+       ════════════════════════════════════════════ -->
+  <section id="videos" aria-label="Travel videos">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-header-left">
+          <p class="section-label">Cinematic Travel</p>
+          <h2 class="section-title">Stories in Motion</h2>
+        </div>
+      </div>
+
+      <p class="section-subtitle reveal" style="margin-bottom:0;">
+        Raw, unfiltered moments from the road — from golden hour in the Sahara to midnight sun in the Arctic. Each video is a postcard you can feel.
+      </p>
+
+      <div class="videos-grid">
+        <!--
+          To add your own videos:
+          1. Place .mp4 files in the /videos/ folder
+          2. Set data-src="videos/your-video.mp4" on .video-card
+          3. Add a poster thumbnail: poster="images/thumb-1.jpg"
+          4. Remove the .video-thumb-placeholder div and use a <video> tag instead
+        -->
+
+        <article class="video-card reveal" data-src="videos/bali-story.mp4" id="video-card-1"
+                 role="button" tabindex="0" aria-label="Watch Bali in 60 Seconds video">
+          <div class="video-thumb">
+            <!--
+              <video poster="images/thumb-bali.jpg" preload="none">
+                <source src="videos/bali-story.mp4" type="video/mp4" />
+              </video>
+            -->
+            <div class="video-thumb-placeholder" style="background:linear-gradient(135deg,#1a2a1a,#0d1a0d);">
+              <span style="font-size:2rem;">🌿</span>
+              <span>videos/bali-story.mp4</span>
+            </div>
+            <div class="play-btn-overlay" aria-hidden="true">
+              <div class="play-btn">▶</div>
+            </div>
+          </div>
+          <div class="video-meta">
+            <h3 class="video-title">Bali in 60 Seconds</h3>
+            <p class="video-subtitle">🌏 Bali, Indonesia</p>
+            <span class="video-duration">⏱ 01:02</span>
+          </div>
+        </article>
+
+        <article class="video-card reveal" data-src="videos/sahara-night.mp4" id="video-card-2"
+                 role="button" tabindex="0" aria-label="Watch One Night in the Sahara video">
+          <div class="video-thumb">
+            <div class="video-thumb-placeholder" style="background:linear-gradient(135deg,#2a1a0a,#1a0f05);">
+              <span style="font-size:2rem;">🏜️</span>
+              <span>videos/sahara-night.mp4</span>
+            </div>
+            <div class="play-btn-overlay" aria-hidden="true">
+              <div class="play-btn">▶</div>
+            </div>
+          </div>
+          <div class="video-meta">
+            <h3 class="video-title">One Night in the Sahara</h3>
+            <p class="video-subtitle">🌍 Morocco</p>
+            <span class="video-duration">⏱ 02:34</span>
+          </div>
+        </article>
+
+        <article class="video-card reveal" data-src="videos/svalbard-midnight.mp4" id="video-card-3"
+                 role="button" tabindex="0" aria-label="Watch Midnight Sun — Svalbard video">
+          <div class="video-thumb">
+            <div class="video-thumb-placeholder" style="background:linear-gradient(135deg,#0a1a2a,#060d15);">
+              <span style="font-size:2rem;">🌌</span>
+              <span>videos/svalbard-midnight.mp4</span>
+            </div>
+            <div class="play-btn-overlay" aria-hidden="true">
+              <div class="play-btn">▶</div>
+            </div>
+          </div>
+          <div class="video-meta">
+            <h3 class="video-title">Midnight Sun — Svalbard</h3>
+            <p class="video-subtitle">🇳🇴 Norway</p>
+            <span class="video-duration">⏱ 03:15</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video modal -->
+  <div id="video-modal" role="dialog" aria-modal="true" aria-label="Video player">
+    <div class="modal-video-wrap">
+      <button class="modal-close" id="modal-close" aria-label="Close video">✕</button>
+      <video id="modal-video" controls playsinline></video>
+    </div>
+  </div>
+
+  <!-- ════════════════════════════════════════════
+       TRAVEL TIPS SECTION
+       ════════════════════════════════════════════ -->
+  <section id="tips" aria-label="Travel tips from Sanjay">
+    <div class="container">
+      <div class="tips-intro reveal">
+        <p class="section-label">From the Field</p>
+        <h2 class="section-title">Honest Travel Tips</h2>
+        <div class="divider" aria-hidden="true"></div>
+        <p class="section-subtitle">
+          No fluff. No sponsored nonsense. Just hard-earned wisdom from years of road, rail, and wrong turns — to help you travel smarter and live deeper.
+        </p>
+      </div>
+
+      <div class="tips-grid">
+
+        <article class="tip-card reveal" id="tip-pack-light">
+          <div class="tip-icon" aria-hidden="true">🎒</div>
+          <h3 class="tip-title">Pack Half, Live Double</h3>
+          <p class="tip-body">
+            Every item you carry becomes a decision to make. I've travelled weeks out of a 20L daypack and it changed everything — more freedom, faster moves, zero baggage fees. If you can't wear it three ways, leave it.
+          </p>
+          <span class="tip-number" aria-hidden="true">01</span>
+        </article>
+
+        <article class="tip-card reveal" id="tip-slow-travel">
+          <div class="tip-icon" aria-hidden="true">🐢</div>
+          <h3 class="tip-title">Slow Travel Wins</h3>
+          <p class="tip-body">
+            One week in one city beats six cities in one week. Returning to the same café twice, learning three words in the local language, stumbling on a neighbourhood festival nobody planned for — that's where the magic hides.
+          </p>
+          <span class="tip-number" aria-hidden="true">02</span>
+        </article>
+
+        <article class="tip-card reveal" id="tip-local-first">
+          <div class="tip-icon" aria-hidden="true">🗺️</div>
+          <h3 class="tip-title">Local Connections First</h3>
+          <p class="tip-body">
+            Before any trip, I message at least one local — via travel forums, Instagram, or Couchsurfing. A 10-minute coffee with someone who actually lives there is worth more than any guidebook ever written.
+          </p>
+          <span class="tip-number" aria-hidden="true">03</span>
+        </article>
+
+        <article class="tip-card reveal" id="tip-budget">
+          <div class="tip-icon" aria-hidden="true">💰</div>
+          <h3 class="tip-title">Budget for Experiences</h3>
+          <p class="tip-body">
+            Splurge on the things you'll remember forever (a night in the Sahara, a cooking class in Oaxaca) and save on the rest. No one ever looks back fondly on an expensive hotel breakfast.
+          </p>
+          <span class="tip-number" aria-hidden="true">04</span>
+        </article>
+
+        <article class="tip-card reveal" id="tip-morning">
+          <div class="tip-icon" aria-hidden="true">🌅</div>
+          <h3 class="tip-title">Own the Early Hours</h3>
+          <p class="tip-body">
+            I'm at every famous site at sunrise — empty streets, golden light, and no crowds. The Angkor Wat moment that went viral? That was 5:30am. The secret is waking up when nobody else does.
+          </p>
+          <span class="tip-number" aria-hidden="true">05</span>
+        </article>
+
+        <article class="tip-card reveal" id="tip-offline">
+          <div class="tip-icon" aria-hidden="true">📴</div>
+          <h3 class="tip-title">Embrace Getting Lost</h3>
+          <p class="tip-body">
+            Download offline maps, then put the phone away. Some of my greatest discoveries happened when I took a wrong turn. The best restaurants in the world don't have signs. Follow the smells.
+          </p>
+          <span class="tip-number" aria-hidden="true">06</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════
+       CONTACT SECTION
+       ════════════════════════════════════════════ -->
+  <section id="contact" aria-label="Contact Sanjay">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact info -->
+        <div class="contact-info reveal">
+          <p class="section-label">Let's Connect</p>
+          <h2 class="section-title">Say Hello</h2>
+          <div class="divider" aria-hidden="true"></div>
+          <p class="contact-description">
+            Whether you want to collaborate on a travel project, get advice on a trip, or just swap stories from the road — I'd love to hear from you. Based in Oslo, always dreaming of somewhere else.
+          </p>
+
+          <div class="contact-methods" role="list" aria-label="Contact options">
+            <a href="mailto:hello@postcardsfromsanjay.com" class="contact-method" role="listitem"
+               id="contact-email-link" aria-label="Email Sanjay">
+              <span class="method-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <span>hello@postcardsfromsanjay.com</span>
+            </a>
+
+            <a href="https://www.instagram.com/" class="contact-method" target="_blank" rel="noopener noreferrer"
+               role="listitem" id="contact-instagram-link" aria-label="Sanjay on Instagram">
+              <span class="method-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </span>
+              <span>@postcardsfromsanjay</span>
+            </a>
+
+            <div class="contact-method" role="listitem" aria-label="Sanjay's location">
+              <span class="method-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span>Oslo, Norway 🇳🇴</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="reveal">
+          <div class="contact-form">
+            <form id="contact-form" novalidate aria-label="Contact form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="form-name">Your Name</label>
+                  <input type="text" id="form-name" name="name" placeholder="Jane Smith" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="form-email">Email Address</label>
+                  <input type="email" id="form-email" name="email" placeholder="jane@example.com" required autocomplete="email" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <select id="form-subject" name="subject" required>
+                  <option value="" disabled selected>Pick a topic…</option>
+                  <option value="collab">Collaboration / Brand Partnership</option>
+                  <option value="advice">Travel Advice</option>
+                  <option value="media">Press / Media Enquiry</option>
+                  <option value="general">Just Saying Hi 👋</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Your Message</label>
+                <textarea id="form-message" name="message" placeholder="Tell me about your travel dreams, a destination you're planning, or how we could work together…" required></textarea>
+              </div>
+
+              <button type="submit" class="form-submit" id="form-submit-btn">
+                Send Postcard
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </form>
+
+            <div id="form-success" class="form-success" role="alert" aria-live="polite">
+              <span class="success-icon">✈️</span>
+              <p class="success-title">Postcard Sent!</p>
+              <p class="success-sub">Thanks for reaching out. I'll get back to you within 48 hours. Safe travels!</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════════
+       FOOTER
+       ════════════════════════════════════════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo" aria-label="Postcards From Sanjay — Back to top">
+            Postcards <span>From Sanjay</span>
+          </a>
+          <p class="footer-tagline">
+            Stories from the road, written for those with wanderlust in their hearts and adventure in their eyes.
+          </p>
+          <form class="footer-newsletter" aria-label="Newsletter signup" id="newsletter-form">
+            <input type="email" id="newsletter-email" placeholder="Your email…" aria-label="Enter your email for newsletter" required />
+            <button type="submit" id="newsletter-btn">Subscribe</button>
+          </form>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <nav class="footer-links" aria-label="Footer navigation">
+            <a href="#about">About Sanjay</a>
+            <a href="#gallery">Photo Gallery</a>
+            <a href="#videos">Travel Videos</a>
+            <a href="#tips">Travel Tips</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+
+        <div class="footer-col">
+          <h4>Destinations</h4>
+          <nav class="footer-links" aria-label="Destinations navigation">
+            <a href="#gallery">Asia</a>
+            <a href="#gallery">Europe</a>
+            <a href="#gallery">Africa</a>
+            <a href="#gallery">Americas</a>
+            <a href="#gallery">Scandinavia</a>
+          </nav>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; <span id="footer-year"></span> Postcards From Sanjay. Made with <span class="heart">♥</span> in Oslo, Norway.
+        </p>
+
+        <div class="footer-social" role="list" aria-label="Social media">
+          <a href="#" class="footer-social-link" role="listitem" aria-label="Instagram" title="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="footer-social-link" role="listitem" aria-label="YouTube" title="YouTube">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.41 19.1C5.12 19.56 12 19.56 12 19.56s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95 29 29 0 0 0 .46-5.32 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+          </a>
+          <a href="#" class="footer-social-link" role="listitem" aria-label="Twitter" title="Twitter">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Inline: dynamic year + keyboard focus for video cards -->
+  <script>
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+    // Allow keyboard activation of video cards
+    document.querySelectorAll('.video-card[data-src]').forEach(card => {
+      card.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); card.click(); }
+      });
+    });
+
+    // Allow keyboard activation of gallery items
+    document.querySelectorAll('.gallery-item[data-src]').forEach(item => {
+      item.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); item.click(); }
+      });
+    });
+  </script>
+
+  <!-- Main script -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
