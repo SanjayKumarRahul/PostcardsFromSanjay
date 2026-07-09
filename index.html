@@ -400,76 +400,47 @@
       </div>
 
       <p class="section-subtitle reveal" style="margin-bottom:0;">
-        Raw, unfiltered moments from the road — from golden hour in the Sahara to midnight sun in the Arctic. Each video is a postcard you can feel.
+        Raw, unfiltered moments from the road — straight from the streets and fjords of Oslo. Each video is a postcard you can feel.
       </p>
 
-      <div class="videos-grid">
-        <!--
-          To add your own videos:
-          1. Place .mp4 files in the /videos/ folder
-          2. Set data-src="videos/your-video.mp4" on .video-card
-          3. Add a poster thumbnail: poster="images/thumb-1.jpg"
-          4. Remove the .video-thumb-placeholder div and use a <video> tag instead
-        -->
+      <div class="videos-grid" style="grid-template-columns: repeat(2, 1fr);">
 
-        <article class="video-card reveal" data-src="videos/bali-story.mp4" id="video-card-1"
-                 role="button" tabindex="0" aria-label="Watch Bali in 60 Seconds video">
+        <article class="video-card reveal" data-src="videos/Oslo1.mp4" id="video-card-1"
+                 role="button" tabindex="0" aria-label="Watch Oslo — Part 1 video">
           <div class="video-thumb">
-            <!--
-              <video poster="images/thumb-bali.jpg" preload="none">
-                <source src="videos/bali-story.mp4" type="video/mp4" />
-              </video>
-            -->
-            <div class="video-thumb-placeholder" style="background:linear-gradient(135deg,#1a2a1a,#0d1a0d);">
-              <span style="font-size:2rem;">🌿</span>
-              <span>videos/bali-story.mp4</span>
-            </div>
+            <video preload="metadata" muted playsinline
+                   aria-label="Oslo video 1 preview thumbnail">
+              <source src="videos/Oslo1.mp4" type="video/mp4" />
+            </video>
             <div class="play-btn-overlay" aria-hidden="true">
               <div class="play-btn">▶</div>
             </div>
           </div>
           <div class="video-meta">
-            <h3 class="video-title">Bali in 60 Seconds</h3>
-            <p class="video-subtitle">🌏 Bali, Indonesia</p>
-            <span class="video-duration">⏱ 01:02</span>
+            <h3 class="video-title">Oslo — Part I</h3>
+            <p class="video-subtitle">🇳🇴 Oslo, Norway</p>
+            <span class="video-duration">⏱ Watch now</span>
           </div>
         </article>
 
-        <article class="video-card reveal" data-src="videos/sahara-night.mp4" id="video-card-2"
-                 role="button" tabindex="0" aria-label="Watch One Night in the Sahara video">
+        <article class="video-card reveal" data-src="videos/Oslo2.mp4" id="video-card-2"
+                 role="button" tabindex="0" aria-label="Watch Oslo — Part 2 video">
           <div class="video-thumb">
-            <div class="video-thumb-placeholder" style="background:linear-gradient(135deg,#2a1a0a,#1a0f05);">
-              <span style="font-size:2rem;">🏜️</span>
-              <span>videos/sahara-night.mp4</span>
-            </div>
+            <video preload="metadata" muted playsinline
+                   aria-label="Oslo video 2 preview thumbnail">
+              <source src="videos/Oslo2.mp4" type="video/mp4" />
+            </video>
             <div class="play-btn-overlay" aria-hidden="true">
               <div class="play-btn">▶</div>
             </div>
           </div>
           <div class="video-meta">
-            <h3 class="video-title">One Night in the Sahara</h3>
-            <p class="video-subtitle">🌍 Morocco</p>
-            <span class="video-duration">⏱ 02:34</span>
+            <h3 class="video-title">Oslo — Part II</h3>
+            <p class="video-subtitle">🇳🇴 Oslo, Norway</p>
+            <span class="video-duration">⏱ Watch now</span>
           </div>
         </article>
 
-        <article class="video-card reveal" data-src="videos/svalbard-midnight.mp4" id="video-card-3"
-                 role="button" tabindex="0" aria-label="Watch Midnight Sun — Svalbard video">
-          <div class="video-thumb">
-            <div class="video-thumb-placeholder" style="background:linear-gradient(135deg,#0a1a2a,#060d15);">
-              <span style="font-size:2rem;">🌌</span>
-              <span>videos/svalbard-midnight.mp4</span>
-            </div>
-            <div class="play-btn-overlay" aria-hidden="true">
-              <div class="play-btn">▶</div>
-            </div>
-          </div>
-          <div class="video-meta">
-            <h3 class="video-title">Midnight Sun — Svalbard</h3>
-            <p class="video-subtitle">🇳🇴 Norway</p>
-            <span class="video-duration">⏱ 03:15</span>
-          </div>
-        </article>
       </div>
     </div>
   </section>
