@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -51,11 +51,64 @@
       <li><a href="#contact" class="nav-cta">Say Hello</a></li>
     </ul>
 
-    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+    <div class="nav-right">
+      <!-- Theme switcher -->
+      <button class="theme-btn" id="theme-btn" aria-label="Change colour theme" aria-expanded="false" title="Change theme">
+        🎨
+      </button>
+      <div class="theme-panel" id="theme-panel" role="menu" aria-label="Colour themes">
+        <p class="theme-panel-title">Choose a Theme</p>
+        <div class="theme-list">
+          <button class="theme-option active" data-theme="dark" role="menuitem" id="theme-dark">
+            <span class="theme-swatch swatch-dark" aria-hidden="true"></span>
+            <span class="theme-option-label">
+              <span class="theme-option-name">🌑 Dark</span>
+              <span class="theme-option-sub">Midnight wanderer</span>
+            </span>
+            <span class="theme-check" aria-label="active">✓</span>
+          </button>
+          <button class="theme-option" data-theme="light" role="menuitem" id="theme-light">
+            <span class="theme-swatch swatch-light" aria-hidden="true"></span>
+            <span class="theme-option-label">
+              <span class="theme-option-name">☀️ Light</span>
+              <span class="theme-option-sub">Golden hour</span>
+            </span>
+            <span class="theme-check" aria-label="active">✓</span>
+          </button>
+          <button class="theme-option" data-theme="ocean" role="menuitem" id="theme-ocean">
+            <span class="theme-swatch swatch-ocean" aria-hidden="true"></span>
+            <span class="theme-option-label">
+              <span class="theme-option-name">🌊 Ocean</span>
+              <span class="theme-option-sub">Deep sea blues</span>
+            </span>
+            <span class="theme-check" aria-label="active">✓</span>
+          </button>
+          <button class="theme-option" data-theme="sunset" role="menuitem" id="theme-sunset">
+            <span class="theme-swatch swatch-sunset" aria-hidden="true"></span>
+            <span class="theme-option-label">
+              <span class="theme-option-name">🌅 Sunset</span>
+              <span class="theme-option-sub">Dusk &amp; neon</span>
+            </span>
+            <span class="theme-check" aria-label="active">✓</span>
+          </button>
+          <button class="theme-option" data-theme="forest" role="menuitem" id="theme-forest">
+            <span class="theme-swatch swatch-forest" aria-hidden="true"></span>
+            <span class="theme-option-label">
+              <span class="theme-option-name">🌿 Forest</span>
+              <span class="theme-option-sub">Emerald depths</span>
+            </span>
+            <span class="theme-check" aria-label="active">✓</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile hamburger -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
   </nav>
 
   <!-- ════════════════════════════════════════════

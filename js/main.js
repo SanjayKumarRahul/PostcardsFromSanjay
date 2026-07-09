@@ -1,14 +1,82 @@
 // ============================================================
 // POSTCARDS FROM SANJAY — Main JavaScript
-// Particles | Scroll effects | Gallery | Video modal | Forms
+// Particles | Scroll | Gallery | Video modal | Forms | Themes
 // ============================================================
 
 document.addEventListener('DOMContentLoaded', () => {
 
+  /* ── 0. THEME SWITCHER ── */
+  const THEMES = ['dark', 'light', 'ocean', 'sunset', 'forest'];
+  const htmlEl      = document.documentElement;
+  const themeBtn    = document.getElementById('theme-btn');
+  const themePanel  = document.getElementById('theme-panel');
+  const themeOpts   = document.querySelectorAll('.theme-option');
+
+  // Apply a theme: set data-theme, update active state, persist
+  function applyTheme(theme) {
+    if (!THEMES.includes(theme)) theme = 'dark';
+    htmlEl.setAttribute('data-theme', theme);
+    localStorage.setItem('pfs-theme', theme);
+
+    // Update active classes
+    themeOpts.forEach(opt => {
+      opt.classList.toggle('active', opt.dataset.theme === theme);
+    });
+
+    // Update button label
+    if (themeBtn) themeBtn.setAttribute('aria-label', `Theme: ${theme}`);
+
+    // Update particle canvas opacity to match theme
+    const canvas = document.getElementById('particles-canvas');
+    if (canvas) {
+      const opacityMap = {
+        dark: 0.4, light: 0.15, ocean: 0.45, sunset: 0.45, forest: 0.4
+      };
+      canvas.style.opacity = opacityMap[theme] ?? 0.4;
+    }
+  }
+
+  // Restore saved theme (or system preference fallback)
+  const saved = localStorage.getItem('pfs-theme');
+  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyTheme(saved || (prefersDark ? 'dark' : 'light'));
+
+  // Toggle panel open/close
+  themeBtn?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = themePanel.classList.toggle('open');
+    themeBtn.setAttribute('aria-expanded', isOpen);
+  });
+
+  // Select a theme option
+  themeOpts.forEach(opt => {
+    opt.addEventListener('click', () => {
+      applyTheme(opt.dataset.theme);
+      themePanel.classList.remove('open');
+      themeBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Close panel on outside click
+  document.addEventListener('click', (e) => {
+    if (!themeBtn?.contains(e.target) && !themePanel?.contains(e.target)) {
+      themePanel?.classList.remove('open');
+      themeBtn?.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Close panel on Escape key
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      themePanel?.classList.remove('open');
+      themeBtn?.setAttribute('aria-expanded', 'false');
+    }
+  });
+
   /* ── 1. NAVBAR: scroll effect + mobile toggle ── */
-  const navbar = document.getElementById('navbar');
+  const navbar    = document.getElementById('navbar');
   const navToggle = document.querySelector('.nav-toggle');
-  const navLinks = document.querySelector('.nav-links');
+  const navLinks  = document.querySelector('.nav-links');
 
   window.addEventListener('scroll', () => {
     navbar.classList.toggle('scrolled', window.scrollY > 40);
